@@ -1,0 +1,3 @@
+This is guru
+Starting a git course to learn
+created git-course repository
